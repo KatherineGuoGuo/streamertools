@@ -375,6 +375,19 @@ export default class extends BaseSeeder {
         ],
         status: 'approved',
       },
+      {
+        iconUrl: 'https://emoteresizer.net/web-app-manifest-512x512.png',
+        name: 'EmoteResizer',
+        slug: 'emoteresizer',
+        url: 'https://emoteresizer.net/',
+        description:
+          'Free browser-based tool to resize emotes, badges, stickers and emoji to the exact sizes Twitch, Kick, YouTube, Discord, Slack and 7TV require. Supports animated GIFs with auto-compression under each platform file-size limit. No signup, no watermark, files never leave your browser.',
+        prices: ['free'],
+        providers: ['twitch', 'youtube', 'kick'],
+        tags: ['emote', 'emoji', 'resizer', 'badge', 'sticker', 'discord', 'slack', '7tv', 'image'],
+        screenshots: ['https://emoteresizer.net/og-image.png'],
+        status: 'approved',
+      },
     ])
   }
 }
